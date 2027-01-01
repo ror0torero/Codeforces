@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 24 | 7 |
+| 25 | 8 |
 
 ---
 
@@ -14,6 +14,7 @@
 
 - [*special](#special) (1)
 - [brute force](#brute-force) (4)
+- [constructive algorithms](#constructive-algorithms) (1)
 - [greedy](#greedy) (4)
 - [implementation](#implementation) (16)
 - [math](#math) (8)
@@ -36,6 +37,12 @@
 | 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/ror0torero/Codeforces/blob/HEAD/231/A%20-%20Team/solution.cpp) |
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/ror0torero/Codeforces/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.cpp) |
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/ror0torero/Codeforces/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.cpp) |
+
+### constructive algorithms
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1862B | [Sequence Game](https://codeforces.com/contest/1862/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/ror0torero/Codeforces/blob/HEAD/1862/B%20-%20Sequence%20Game/solution.cpp) |
 
 ### greedy
 
